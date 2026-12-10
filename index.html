@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucía Ferrer · Fisioterapia infantil a domicilio en Sevilla</title>
+<meta name="description" content="Fisioterapia pediátrica a domicilio en Sevilla: bebés y niños. Respiratoria, digestiva, desarrollo motor, neurología y ortopedia.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Web de ejemplo para curso: estructura inspirada en una web de fisioterapia pediátrica, con nombre, textos, datos y fotos inventados. */
+:root{--ink:#1f3a4a;--txt:#4d5a63;--green:#e8735a;--green-d:#c9563e;--orange:#2f8f9d;--mint:#fdf3ec;--line:#f0e2d8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font:16px/1.65 "Nunito",system-ui,sans-serif;color:var(--txt);background:#fff;overflow-x:clip}
+h1,h2,h3{font-family:"Lora",Georgia,serif;color:var(--ink);line-height:1.15;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,54px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,7vw,96px) 0}
+.mint{background:var(--mint)}
+.kicker{color:var(--orange);font-weight:700;font-size:18px;margin:0 0 6px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:14px 30px;border-radius:100px;transition:background .2s;border:0;font:inherit;font-weight:700;cursor:pointer;min-height:48px}
+.btn:hover{background:var(--green-d)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.photo{border-radius:24px;object-fit:cover;width:100%;background:#e8f2ef}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px;flex-wrap:wrap}
+.logo{font-weight:800;color:var(--ink);text-decoration:none;font-size:19px;display:flex;align-items:center;gap:10px}
+.logo span{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--green);color:#fff;font-size:16px}
+.menu{display:flex;gap:22px;flex-wrap:wrap;font-weight:600;font-size:15px}
+.menu a{text-decoration:none}.menu a:hover{color:var(--green-d)}
+@media(max-width:820px){.menu{display:none}}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#inicio"><span>LF</span>Lucía Ferrer</a>
+  <nav class="menu"><a href="#servicios">Servicios</a><a href="#sobremi">Sobre mí</a><a href="#como">Cómo trabajo</a><a href="#tarifas">Tarifas</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn" href="#contacto">Pedir cita</a>
+</div></header>
+
+<style>
+.hero{text-align:center;padding-top:clamp(48px,6vw,80px)}
+.hero p.lead{max-width:640px;margin:0 auto 28px;font-size:18px}
+.hero .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
+.hero-img{position:relative;max-width:860px;margin:0 auto}
+.hero-img img{aspect-ratio:16/10}
+.stats{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:-42px;position:relative}
+.stat{background:#fff;border-radius:18px;box-shadow:0 12px 30px rgba(31,58,74,.12);padding:18px 28px;min-width:200px}
+.stat b{display:block;font-size:34px;color:var(--orange);font-weight:800;line-height:1.1}
+.sample{font-size:13px;color:#8a9097;margin-top:14px}
+</style>
+<section class="hero band" id="inicio"><div class="wrap">
+  <p class="kicker">Fisioterapia pediátrica en Sevilla</p>
+  <h1>Fisioterapia para bebés y niños, sin salir de casa</h1>
+  <p class="lead">Acompaño a bebés y niños en su desarrollo con un trato cercano y sin prisas, en el lugar donde mejor se sienten: su propio hogar.</p>
+  <div class="ctas"><a class="btn" href="#contacto">Escríbeme</a><a class="btn ghost" href="#sobremi">Quién soy</a></div>
+  <div class="hero-img"><img class="photo" src="https://img.magnific.com/free-photo/full-shot-woman-holding-kid-gym-ball_23-2148866215.jpg?w=1200" alt="Fisioterapeuta trabajando con un niño sobre una pelota"></div>
+  <div class="stats">
+    <div class="stat"><b>15 años</b>tratando a peques</div>
+    <div class="stat"><b>+600</b>familias acompañadas</div>
+  </div>
+  <p class="sample">Cifras de ejemplo</p>
+</div></section>
+
+<style>
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.split img{aspect-ratio:4/3.4}
+.checks{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.checks li{padding-left:32px;position:relative}
+.checks li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+@media(max-width:760px){.split{grid-template-columns:1fr}}
+</style>
+<section class="band mint"><div class="wrap split">
+  <img class="photo" src="https://img.magnific.com/free-photo/happy-smiling-cute-toddler-is-lying-special-table-surrounded-by-ortopedic-toys-while-expirienced-masseur-making-massage-him_613910-21545.jpg?w=1000" alt="Bebé sonriente durante una sesión de fisioterapia">
+  <div>
+    <p class="kicker">Mi forma de trabajar</p>
+    <h2>Cuidar en casa, aprender en familia</h2>
+    <p>Combino mi trabajo en una unidad de desarrollo infantil con las visitas a domicilio. En casa el peque está tranquilo, rodeado de sus cosas, y yo puedo ver cómo se mueve en su día a día.</p>
+    <p>En cada visita os enseño qué hacer entre sesiones, para que el avance no dependa solo de mí.</p>
+    <ul class="checks">
+      <li>Sesiones en vuestro domicilio, sin desplazamientos</li>
+      <li>Pautas sencillas para practicar en familia</li>
+      <li>Comunicación directa conmigo entre visitas</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.center{text-align:center;max-width:680px;margin:0 auto 44px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:3/2;border-radius:0}
+.card .in{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.card details{margin:4px 0 18px;font-size:15px}
+.card summary{cursor:pointer;color:var(--green-d);font-weight:600;list-style:none;padding:6px 0}
+.card summary::-webkit-details-marker{display:none}
+.card summary::after{content:" +"}.card details[open] summary::after{content:" –"}
+.card .btn{margin-top:auto;align-self:flex-start;padding:11px 22px;min-height:44px;font-size:15px}
+@media(max-width:960px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid3{grid-template-columns:1fr}}
+</style>
+<section class="band" id="servicios"><div class="wrap">
+  <div class="center"><p class="kicker">Servicios</p><h2>Lo que trabajo con los más pequeños</h2><p>Trato a bebés desde las primeras semanas de vida y a niños en edad escolar. Estas son las áreas en las que más familias me consultan.</p></div>
+  <div class="grid3" id="cards"></div>
+</div></section>
+
+<section class="band mint" id="sobremi"><div class="wrap split">
+  <div>
+    <p class="kicker">Sobre mí</p>
+    <h2>Hola, soy Lucía</h2>
+    <p>Soy fisioterapeuta y llevo toda mi carrera dedicada a la infancia. Me apasiona ver cómo un bebé que no se giraba empieza a voltear, o cómo un niño gana confianza al caminar.</p>
+    <p>He trabajado con peques con retraso en el desarrollo, prematuridad, problemas respiratorios y alteraciones neurológicas, siempre en coordinación con pediatras y otros especialistas.</p>
+    <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;color:var(--ink)">Ver mi formación</summary>
+      <ul class="checks">
+        <li>Grado en Fisioterapia</li>
+        <li>Máster en fisioterapia pediátrica</li>
+        <li>Formación en fisioterapia respiratoria infantil</li>
+        <li>Formación en terapia manual pediátrica y desarrollo motor</li>
+      </ul>
+      <p class="sample">Formación de ejemplo</p>
+    </details>
+  </div>
+  <img class="photo" src="https://img.magnific.com/free-photo/young-latin-woman-wearing-physiotherapist-uniform-holding-anatomical-model-vertebral-column-physiotherapy-clinic_839833-8027.jpg?w=1000" alt="Lucía, fisioterapeuta, con su uniforme" style="aspect-ratio:4/4.4">
+</div></section>
+
+<style>
+.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
+.price{border:1px solid var(--line);border-radius:22px;padding:30px 28px;display:flex;flex-direction:column;background:#fff}
+.price.top{border:2px solid var(--green);box-shadow:0 16px 36px rgba(232,115,90,.18)}
+.price .amt{font-size:42px;font-weight:800;color:var(--ink);line-height:1;margin:6px 0 4px;white-space:nowrap}
+.price .amt small{font-size:16px;font-weight:600;color:var(--txt)}
+.price ul{margin:18px 0 24px}
+.price .btn{margin-top:auto;justify-content:center}
+.tag{align-self:flex-start;background:var(--orange);color:#fff;font-size:13px;font-weight:700;border-radius:100px;padding:3px 12px;margin-bottom:10px}
+@media(max-width:860px){.prices{grid-template-columns:1fr;max-width:460px;margin:0 auto}}
+</style>
+<section class="band" id="tarifas"><div class="wrap">
+  <div class="center"><p class="kicker">Tarifas</p><h2>Precios claros, sin sorpresas</h2><p>Todas las sesiones son a domicilio en Sevilla capital y área metropolitana.</p></div>
+  <div class="prices">
+    <div class="price"><h3>Primera valoración</h3><div class="amt">60 €</div><p>Para conocer al peque y decidir juntos si necesita tratamiento.</p><ul class="checks"><li>Unos 60 minutos</li><li>Exploración completa</li><li>Informe con recomendaciones</li></ul><a class="btn" href="#contacto">Reservar</a></div>
+    <div class="price top"><span class="tag">La más elegida</span><h3>Sesión suelta</h3><div class="amt">50 € <small>/ sesión</small></div><p>Para seguir el tratamiento a tu ritmo, sin compromiso.</p><ul class="checks"><li>Unos 45 minutos</li><li>Pautas para casa</li><li>Seguimiento por mensaje</li></ul><a class="btn" href="#contacto">Reservar</a></div>
+    <div class="price"><h3>Bono 5 sesiones</h3><div class="amt">225 €</div><p>Para tratamientos de varias semanas con un precio más ajustado.</p><ul class="checks"><li>5 sesiones de 45 minutos</li><li>Revisión de objetivos</li><li>Válido 3 meses</li></ul><a class="btn" href="#contacto">Reservar</a></div>
+  </div>
+  <p class="sample" style="text-align:center">Precios de ejemplo</p>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;counter-reset:s}
+.step{background:#fff;border-radius:22px;padding:30px 26px;position:relative}
+.step .ic{width:56px;height:56px;border-radius:16px;background:rgba(232,115,90,.13);display:grid;place-items:center;margin-bottom:16px}
+.step .ic svg{width:28px;height:28px;stroke:var(--green-d);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.step .n{position:absolute;top:22px;right:24px;font-size:44px;font-weight:800;color:rgba(47,143,157,.3);line-height:1}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band mint" id="como"><div class="wrap">
+  <div class="center"><p class="kicker">Cómo trabajo</p><h2>Empezar es más fácil de lo que parece</h2></div>
+  <div class="steps">
+    <div class="step"><span class="n">1</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.7A8 8 0 1 1 21 12z"/></svg></div><h3>Hablamos</h3><p>Me escribes, me cuentas qué te preocupa y resolvemos dudas en una llamada corta y gratuita.</p></div>
+    <div class="step"><span class="n">2</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div><h3>Voy a vuestra casa</h3><p>Valoro al peque con calma y os explico qué he visto y qué plan de trabajo os propongo.</p></div>
+    <div class="step"><span class="n">3</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 4 7-8"/><path d="M15 8h5v5"/></svg></div><h3>Avanzamos juntos</h3><p>Revisamos la evolución en cada visita y ajustamos los ejercicios para que encajen en vuestra rutina.</p></div>
+  </div>
+</div></section>
+
+<style>
+.rev-track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;scrollbar-width:thin}
+.rev{flex:0 0 min(360px,86%);scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.rev .stars{color:var(--orange);font-size:18px;letter-spacing:2px}
+.rev p{font-size:16px;color:var(--ink)}
+.rev b{font-size:14px}
+.rev-nav{display:flex;gap:10px;justify-content:center;margin-top:10px}
+.rev-nav button{width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:#fff;cursor:pointer;font-size:18px}
+.rev-nav button:hover{background:var(--ink);color:#fff}
+</style>
+<section class="band" id="opiniones"><div class="wrap">
+  <div class="center"><p class="kicker">Opiniones</p><h2>Familias que ya han pasado por aquí</h2><p class="sample">Opiniones de ejemplo para la plantilla</p></div>
+  <div class="rev-track" id="revs"></div>
+  <div class="rev-nav"><button id="prev" aria-label="Anterior">←</button><button id="next" aria-label="Siguiente">→</button></div>
+</div></section>
+
+<style>
+.faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:4px 22px}
+.faq summary{cursor:pointer;font-weight:700;color:var(--ink);padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--green-d);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 16px}
+</style>
+<section class="band mint" id="faq"><div class="wrap">
+  <div class="center"><p class="kicker">Preguntas frecuentes</p><h2>Lo que suelen preguntarme</h2></div>
+  <div class="faq" id="faqs"></div>
+</div></section>
+
+<style>
+.cta{background:var(--ink);color:#fff;border-radius:28px;padding:clamp(36px,5vw,60px);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cta h2{color:#fff;margin:0 0 6px}
+.cta p{margin:0;color:#c9ced4}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
+.gallery img{aspect-ratio:1;border-radius:18px}
+@media(max-width:700px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band"><div class="wrap">
+  <div class="cta"><div><h2>¿Te quedan dudas? Hablamos sin compromiso</h2><p>Una llamada de 15 minutos, gratis, para ver si puedo ayudaros.</p></div><a class="btn" href="#contacto">Quiero hablar con Lucía</a></div>
+  <div class="gallery">
+    <img class="photo" src="https://img.magnific.com/free-photo/full-shot-kid-gym-ball-exercising_23-2148866214.jpg?w=600" alt="Niño haciendo ejercicio sobre una pelota">
+    <img class="photo" src="https://img.magnific.com/free-photo/cute-baby-smiling-crawling-floor-with-his-mother-beside-him_23-2149355636.jpg?w=600" alt="Bebé gateando">
+    <img class="photo" src="https://img.magnific.com/free-photo/little-girl-practising-ball_23-2148570243.jpg?w=600" alt="Niña practicando con una pelota">
+    <img class="photo" src="https://img.magnific.com/free-photo/mother-with-her-baby-daughter-practice-yoga-home_1303-29035.jpg?w=600" alt="Madre y bebé haciendo ejercicios en casa">
+  </div>
+</div></section>
+
+<style>
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,60px)}
+.info{display:grid;gap:18px;margin-top:20px}
+.info div{display:flex;gap:14px;align-items:flex-start}
+.info .ic{flex:none;width:44px;height:44px;border-radius:12px;background:rgba(232,115,90,.13);display:grid;place-items:center}
+.info svg{width:22px;height:22px;stroke:var(--green-d);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.info b{color:var(--ink);display:block}
+.hours{border-collapse:collapse;width:100%;margin-top:6px}
+.hours td{padding:4px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;white-space:nowrap}
+form{background:#fff;border-radius:24px;padding:30px;display:grid;gap:14px;box-shadow:0 12px 30px rgba(31,58,74,.08)}
+label{font-weight:600;color:var(--ink);font-size:15px;display:grid;gap:6px}
+input,textarea,select{font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fffaf6;color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--green);border-color:transparent}
+.ok{display:none;background:rgba(232,115,90,.13);color:var(--green-d);border-radius:12px;padding:12px 14px;font-weight:600}
+@media(max-width:760px){.contact{grid-template-columns:1fr}}
+</style>
+<section class="band mint" id="contacto"><div class="wrap contact">
+  <div>
+    <p class="kicker">Contacto</p>
+    <h2>Escríbeme y lo vemos juntos</h2>
+    <p>Respondo en menos de 24 horas laborables. Si lo prefieres, escríbeme directamente por WhatsApp.</p>
+    <div class="info">
+      <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><b>Teléfono y WhatsApp</b>600 123 456</span></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg></span><span><b>Correo</b>hola@luciaferrerfisio.es</span></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><b>Zona de trabajo</b>Sevilla capital y área metropolitana (a domicilio)</span></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span style="flex:1"><b>Horario</b>
+        <table class="hours"><tr><td>Lunes a viernes</td><td>9:00 – 20:00</td></tr><tr><td>Sábados</td><td>10:00 – 14:00</td></tr><tr><td>Domingos</td><td>Cerrado</td></tr></table></span></div>
+    </div>
+    <p class="sample">Datos de contacto ficticios</p>
+  </div>
+  <form id="f">
+    <label>Tu nombre<input required id="n" autocomplete="name"></label>
+    <label>Teléfono<input required id="t" type="tel" autocomplete="tel"></label>
+    <label>Edad del peque<select id="e"><option>Menos de 6 meses</option><option>De 6 a 12 meses</option><option>De 1 a 3 años</option><option>Más de 3 años</option></select></label>
+    <label>¿Qué os preocupa?<textarea id="m" rows="4"></textarea></label>
+    <button class="btn" type="submit" style="justify-content:center">Enviar mensaje</button>
+    <div class="ok" id="ok">Formulario de demostración: en la web real, aquí se enviaría el mensaje.</div>
+  </form>
+</div></section>
+
+<style>
+footer{background:var(--ink);color:#c9ced4;padding:40px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:#fff}
+footer a{color:#c9ced4}
+.wa{position:fixed;right:22px;bottom:22px;width:62px;height:62px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.2);z-index:30}
+.wa svg{width:32px;height:32px;fill:#fff}
+</style>
+<footer><div class="wrap">
+  <div><b>Lucía Ferrer · Fisioterapia infantil a domicilio</b><br>Sevilla · Nº de colegiada 0000</div>
+  <div>Aviso legal · Privacidad · Cookies<br>Web de ejemplo con datos ficticios. Fotos: Freepik.</div>
+</div></footer>
+<a class="wa" href="#contacto" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg></a>
+
+<script>
+{
+const I='https://img.magnific.com/free-photo/';
+const services=[
+ ['Fisioterapia respiratoria','smiling-mother-with-her-child-doctors-office_329181-9264.jpg','Ayudo a despejar las vías respiratorias cuando hay mocos, tos o bronquiolitis.','Técnicas suaves y adaptadas a cada edad para movilizar secreciones. También acompaño a niños con asma u otras patologías respiratorias crónicas, y enseño a los padres cómo hacer lavados nasales y posiciones que alivian.'],
+ ['Cólicos, gases y estreñimiento','baby-girl-receiving-massage-from-mother_1170-355.jpg','Masaje y terapia manual para un bebé más tranquilo y una tripita más cómoda.','Trabajo con bebés que lloran mucho, tienen reflujo o les cuesta hacer caca. Os enseño un masaje abdominal sencillo para repetir en casa y revisamos posturas al dormir y al comer.'],
+ ['Revisión del recién nacido','newborn-baby-girl-newborn-baby-closeup_169016-66190.jpg','Una valoración en las primeras semanas para detectar a tiempo cualquier asimetría.','Observo cómo mueve la cabeza, si tiene preferencia por un lado o si empieza a aplanarse el cráneo (plagiocefalia). Cuanto antes se detecta, más fácil es corregirlo con cambios posturales y juego.'],
+ ['Desarrollo motor','mother-helping-baby-crawl-full-shot_23-2149409297.jpg','Estimulo los hitos que tardan en llegar: voltear, sentarse, gatear o caminar.','Ideal para peques que van algo más lentos que otros de su edad aunque no tengan un diagnóstico. A través del juego trabajamos fuerza, equilibrio y coordinación.'],
+ ['Neurología infantil','full-shot-woman-helping-boy-exercise_23-2148866154.jpg','Tratamiento continuado para niños con alteraciones del sistema nervioso.','Acompaño a familias de niños con parálisis cerebral, lesiones del plexo braquial al nacer u otros trastornos neurológicos, coordinándome con su equipo médico para fijar objetivos realistas.'],
+ ['Ortopedia infantil','cute-baby-going-their-first-steps_23-2149318242.jpg','Tortícolis, pies, caderas y espalda: cuidamos cómo crece y se mueve su cuerpo.','Abordo la tortícolis congénita, el seguimiento de la displasia de cadera, las escoliosis leves y las alteraciones de la pisada, con ejercicios y consejos para el día a día.']
+];
+document.getElementById('cards').innerHTML=services.map(s=>`<article class="card"><img class="photo" loading="lazy" src="${I+s[1]}?w=700" alt="${s[0]}"><div class="in"><h3>${s[0]}</h3><p>${s[2]}</p><details><summary>Leer más</summary><p>${s[3]}</p></details><a class="btn" href="#contacto">Pedir información</a></div></article>`).join('');
+
+const revs=[
+ ['Nuestra hija lloraba cada tarde por los cólicos. Tras dos visitas y el masaje que nos enseñó, por fin dormimos todos.','Marta, mamá de Vega'],
+ ['Lucía detectó la plagiocefalia muy pronto. Nos dio pautas claras y en pocos meses la cabecita estaba redonda.','Javier, papá de Leo'],
+ ['Que venga a casa es un regalo: el peque está tranquilo y nosotros aprendemos a ayudarle.','Rocío, mamá de Hugo'],
+ ['Mi hijo empezó a andar tarde y estábamos preocupados. Con sus juegos ganó confianza enseguida.','Pablo, papá de Martín']
+];
+const tr=document.getElementById('revs');
+tr.innerHTML=revs.map(r=>`<figure class="rev" style="margin:0"><div class="stars">★★★★★</div><p>“${r[0]}”</p><b>${r[1]}</b></figure>`).join('');
+const step=d=>{const c=tr.querySelector('.rev');tr.scrollBy({left:d*(c.offsetWidth+22),behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('next').onclick=()=>step(1);
+tr.tabIndex=0;tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+const faqs=[
+ ['¿Cómo sé si mi hijo necesita fisioterapia?','Si notas que gira la cabeza siempre hacia el mismo lado, que tarda en alcanzar algún hito o que algo en su forma de moverse te llama la atención, merece la pena una valoración. Tu pediatra también puede orientarte.'],
+ ['¿A partir de qué edad puede tratarse?','Desde los primeros días de vida. De hecho, en muchos casos empezar pronto hace que el tratamiento sea más corto.'],
+ ['¿Sustituye al tratamiento médico?','No. La fisioterapia complementa lo que indica el pediatra o el especialista, y siempre que hace falta me coordino con ellos.'],
+ ['¿Y si mi bebé llora durante la sesión?','Es normal y no pasa nada. Paramos, lo calmamos y seguimos a su ritmo. Por eso me gusta trabajar en casa: el entorno conocido ayuda mucho.'],
+ ['¿Cuántas sesiones hacen falta?','Depende de cada caso. Tras la primera valoración os doy una estimación orientativa y la revisamos según cómo evolucione.'],
+ ['¿Podemos hacer ejercicios en casa?','Sí, y es clave. En cada visita os dejo pautas sencillas que encajan en los cambios de pañal, el baño o el juego.'],
+ ['¿Qué ventajas tiene la fisioterapia a domicilio?','Os ahorráis desplazamientos, el peque está más relajado y puedo adaptar los consejos a vuestra casa real: su cuna, su silla, su zona de juego.']
+];
+document.getElementById('faqs').innerHTML=faqs.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block'});
+}
+</script>
+</body>
+</html>
